@@ -1,0 +1,4 @@
+interface:
+  display_name: "得物服装批量套图"
+  short_description: "按款号生成得物服装灰底方图、长图及各颜色正反面白底图"
+  default_prompt: "用 $dewu-apparel-cover 处理我指定的素材文件夹，核对正反面和颜色，再按款号输出完整套图。"
